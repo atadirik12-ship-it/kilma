@@ -1,3 +1,64 @@
+atadirik12-ship-it
+kilma
+Depo navigasyonu
+Kod
+Sorunlar
+Çekme istekleri
+Temsilciler
+Eylemler
+Projeler
+Wiki
+Güvenlik ve kalite
+İçgörüler
+Ayarlar
+Dosyalar
+Dosyaya git
+t
+T
+.github/ workflows
+apk.ym
+README.md
+klima-kaynak.zip
+kilma/ .github/ iş akışları
+/
+apk.ym
+içinde
+ana
+
+Düzenle
+
+Önizleme
+Girinti modu
+
+Boşluklar
+Girinti boyutu
+
+2
+Satır kaydırma modu
+
+Satır sonu yok
+apk.ym dosyasının içeriğini düzenleme
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
 name: APK
 on: [push, workflow_dispatch]
 jobs:
@@ -18,3 +79,5 @@ jobs:
         with:
           name: klima-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+Tuş hareket odağını Control + Shift + mdeğiştirmek için kullanılır . Alternatif olarak, sayfadaki bir sonraki etkileşimli öğeye geçmek için kullanılır .tabesctab
